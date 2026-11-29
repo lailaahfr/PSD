@@ -20,4 +20,5 @@ chapters:
       - file: polutan-kamal/klasifikasi
   - file: uts-klasifikasi
   - file: klasifikasi-audio
+  - file: image-classification
 
